@@ -9,6 +9,7 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
+//server.js code
 // MySQL Connection
 const db = mysql.createConnection({
   host: process.env.DB_HOST,
